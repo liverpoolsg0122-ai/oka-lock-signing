@@ -46,29 +46,41 @@ label{display:block;font-weight:700;margin:16px 0 6px;font-size:.92rem}input[typ
 <section class="wrap section" id="entry">
 <div class="sub">APPLICATION / 002</div><h3>サイン会参加申込</h3>
 <p class="notice">参加資格：OKA×LOCKオリジナルトレーナーを所有している方。入力内容は運営事務局にメールで届きます。</p>
-<iframe data-tally-src="https://tally.so/embed/DqepWl?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="200" frameborder="0" marginheight="0" marginwidth="0" title="OKA×LOCK"></iframe>
-<script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){try{/^https?:$/.test(new URL(e.dataset.tallySrc,d.baseURI).protocol)&&(e.src=e.dataset.tallySrc)}catch(r){}}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
-<input type="hidden" name="_subject" value="【OKA×LOCK】新規サイン会申し込み">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://liverpoolsg0122-ai.github.io/oka-lock-signing/thanks.html">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
-<label for="name">お名前 <span class="required">必須</span></label>
-<input id="name" name="お名前" type="text" placeholder="例：ロック 太郎" required maxlength="80">
-<label for="email">メールアドレス <span class="required">必須</span></label>
-<input id="email" name="返信先メールアドレス" type="email" placeholder="you@example.com" required maxlength="120">
-<label for="ownership">トレーナー所有確認 <span class="required">必須</span></label>
-<label class="check"><input type="checkbox" name="所有確認" value="OKA×LOCKオリジナルトレーナーを所有しています" required><span>私はOKA×LOCKオリジナルトレーナーを所有しています。サインを受ける本人です。</span></label>
-<label for="message">ボーカルへのメッセージ（任意）</label>
-<textarea id="message" name="ボーカルへのメッセージ" placeholder="例：あの日のシャウトが忘れられません。サインは右胸にお願いします。"></textarea>
-<label class="check"><input type="checkbox" name="注意事項確認" value="確認済み" required><span>開催日時・場所は後日調整となることを了承しました。</span></label>
-<button class="btn" type="submit">正式にエントリーする　→<a href="https://tally.so/r/DqepWl"
-   target="_blank"
-   rel="noopener"
-   class="entry-button">
-  正式にエントリーする
-</a>
-<p class="small">※送信後、メール受付サービスの初回認証が必要になる場合があります。送信内容は指定の受付先へ送られます。</p>
-</form>
+<div class="tally-wrap">
+  <iframe
+    data-tally-src="https://tally.so/embed/DqepWl?alignLeft=1&hideTitle=1&dynamicHeight=1"
+    loading="lazy"
+    width="100%"
+    height="500"
+    frameborder="0"
+    marginheight="0"
+    marginwidth="0"
+    title="OKA×LOCK"
+  ></iframe>
+</div>
+
+<script>
+var d=document,w="https://tally.so/widgets/embed.js",
+v=function(){
+  if(typeof Tally!=="undefined"){
+    Tally.loadEmbeds();
+  }else{
+    d.querySelectorAll('iframe[data-tally-src]:not([src])')
+      .forEach(function(e){
+        e.src=e.dataset.tallySrc;
+      });
+  }
+};
+if(typeof Tally!=="undefined"){
+  v();
+}else if(!d.querySelector('script[src="'+w+'"]')){
+  var s=d.createElement("script");
+  s.src=w;
+  s.onload=v;
+  s.onerror=v;
+  d.body.appendChild(s);
+}
+</script>
 </section>
 <section class="wrap section">
 <div class="sub">IMPORTANT / 003</div><h3>参加にあたっての重要事項</h3>
